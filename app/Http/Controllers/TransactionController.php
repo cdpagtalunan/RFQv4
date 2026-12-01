@@ -87,6 +87,7 @@ class TransactionController extends Controller
     public function get_purchasing_staff(Request $request){
         $conditions = array(
             'user_access' => 1,
+            'deleted_at' => null,
         );
         $relations = array(
             'rapidx_details',
@@ -537,6 +538,7 @@ class TransactionController extends Controller
 
             $to_conditions = array(
                 'user_access' => 1,
+                'deleted_at' => null
             );
             $to_relations = array(
                 'rapidx_details',
