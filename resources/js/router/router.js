@@ -28,7 +28,7 @@ const isLoggedIn = async () => { // * TO VALIDATE IF SESSION STILL EXIST
             return true;
         }
         else{
-            return window.location.href = '/RapidX';
+            return window.location.href = '/RapidXv2';
         }
     });
 }

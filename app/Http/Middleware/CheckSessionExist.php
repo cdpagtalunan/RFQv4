@@ -19,7 +19,7 @@ class CheckSessionExist
         // return $next($request);
         session_start();
         // dd($_SESSION);
-        if (!$_SESSION) {
+        if (!isset($_SESSION['rapidx_user_level_id'])) {
             return redirect('../');
         }
 
