@@ -32944,7 +32944,7 @@ var api = _objectSpread({}, axios);
 // api.defaults.baseURL = import.meta.env.VITE_APP_LARAVEL_SERVER
 // api.defaults.baseURL = 'http://rapidx/ARRS_rev/';
 // api.defaults.withCredentials = true;
-api.defaults.baseURL = 'http://rapidxv2/RFQv4/';
+api.defaults.baseURL = 'http://rapidxv3/RFQv4/';
 // api.get('/csrf-cookie')
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (api);
